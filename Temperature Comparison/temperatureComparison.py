@@ -1,5 +1,5 @@
 """
-Day 1 Project: COmpare Gemini outputs accross different temperature settings
+Day 1 Project: Compare Gemini outputs accross different temperature settings
 
 This script sends the same prompt to Gemini API three times, each at different temperature, 
 and prints result side by side so you can see how temperature affects randomness/creativity in the output.
@@ -12,7 +12,6 @@ Setup:
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
-import os
 
 load_dotenv()  # Load environment variables from .env file
 MODEL = "gemini-2.5-flash"
